@@ -7,8 +7,10 @@
 
 ABU-SSO is a central identity-provider and campus-services prototype for Ahmadu Bello University, Zaria. The project retains the existing account, wallet and QR digital-ID functionality while introducing an OpenID Connect (OIDC) federation design for six independently deployed campus applications.
 
-**Course:** COEN838 — Advanced Software Engineering  
-**Student:** Idris Muhammad Abubakar (P25EGCP9003)
+**Author:** Idris Muhammad Abubakar  
+**Course:** COEN838 — Advanced Software Engineering
+
+> **Project status:** This is an academic software-engineering prototype, not an official ABU-operated identity service or an institutionally approved production system.
 
 > **Implementation status (22 November 2026):** The central ABU-SSO identity provider and all six independently deployed campus OIDC clients are deployed on Render. Browser SSO, central-session revalidation, and the consolidated user activity panel are implemented. Account switching and cross-service logout edge cases should still be completed as a deliberate multi-account acceptance test before every scenario is described as fully verified.
 
@@ -205,7 +207,7 @@ Engineering documentation is maintained in `docs/`, including the requirements t
 ## Author
 
 **Idris Muhammad Abubakar**  
-P25EGCP9003 — Department of Computer Engineering  
+Department of Computer Engineering  
 Ahmadu Bello University, Zaria
 
 ## Acknowledgements
